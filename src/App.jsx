@@ -1,9 +1,16 @@
 import { useState } from 'react';
+
+// Estilos
+import '@assets/styles/root.css';
+import '@root/style.css';
 import './App.css';
+
+// Imagem
 import restaurantImage from './assets/restaurante.webp';
 import Navigation from './components/Navigation.jsx';
 import Cards from './components/Cards.jsx';
 
+// Função da aplicação
 function App() {
 	const [selectedCategory, setSelectedCategory] = useState(0);
 	
